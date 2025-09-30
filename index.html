@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Memory Game</title>
+
+    <style>
+        .card {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 1/1;
+            cursor: pointer;
+            transform-style: preserve-3d;
+            transition: transform 0.5s;
+        }
+
+        .card .front,
+        .card .back {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            border-radius: 0.75rem;
+            backface-visibility: hidden;
+        }
+
+        .card .front {
+            background: #f8f8f8;
+            color: white;
+        }
+
+        .card .back {
+            background: #b17995;
+            transform: rotateY(180deg);
+        }
+
+        .card.flipped {
+            transform: rotateY(180deg);
+        }
+    </style>
+
+</head>
+
+<body class="bg-gray-700 text-white flex items-center justify-center min-h-screen">
+
+    <div class="w-full max-w-2xl p-6">
+
+        <div class="flex justify-between items-center mb-6">
+            <h1 class="text-2xl font-bold">🃏 Memory Game</h1>
+            <button id="restartBtn" class="bg-indigo-500 hover:bg-indigo-600 text-white px-4 py-2 rounded-lg">
+                Restart
+            </button>
+        </div>
+
+        <div class="flex justify-between items-center mb-4 text-sm text-gray-300">
+            <p>Moves: <span id="moves">0</span></p>
+            <p>Time: <span id="timer">00:00</span></p>
+        </div>
+
+        <div class="grid grid-cols-4 gap-4"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
