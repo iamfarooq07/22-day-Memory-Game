@@ -3,7 +3,16 @@ const movesVal = document.getElementById("moves");
 const timeVal = document.getElementById("timer");
 const gridCol = document.querySelector(".grid");
 
-let ans = ["🍎", "🍌", "🍇", "🍉", "🍒", "🍓", "🍍", "🥝"];
+let ans = [
+  "Farooq",
+  "Ali",
+  "Zubair",
+  "Umer",
+  "Zeeshan",
+  "Salman",
+  "Bilal",
+  "shazaib",
+];
 let cards = [];
 let firstCard = null;
 let secendCard = null;
